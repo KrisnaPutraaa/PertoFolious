@@ -40,14 +40,13 @@ export type Project = {
 }
 
 export type Content = {
-  nav: { about: string; experience: string; projects: string; research: string; skills: string; contact: string; cta: string; top: string }
+  nav: { about: string; experience: string; projects: string; skills: string; contact: string; cta: string; top: string }
   hero: { status: string; role: string; tagline: string; primary: string; secondary: string; scroll: string }
   about: { label: string; title: string; titleMuted: string; paragraphs: string[]; photoHintMouse: string; photoHintTouch: string; photoAlt: string }
   stats: { value: string; label: string }[]
   education: { label: string; school: string; degree: string; period: string }
   experience: { label: string; title: string; items: { role: string; company: string; period: string; points: string[] }[] }
   projects: { label: string; title: string; subtitle: string; privateRepo: string; items: Project[] }
-  research: { label: string; title: string; status: string; authors: string; paperTitle: string; summary: string }
   skills: { label: string; title: string; subtitle: string; groups: { name: string; icon: IconName; items: string[] }[]; achievementsTitle: string; achievementTag: string }
   certifications: { name: string; issuer: string; year?: string }[]
   contact: { label: string; title: string; titleMuted: string; text: string; email: string; copied: string }
@@ -61,6 +60,7 @@ const tech = {
   fullstack: ['Java', 'Spring Boot', 'React', 'MySQL'],
   bot: ['Python', 'Telegram Bot API', 'IoT'],
   hof: ['HTML', 'CSS', 'GitHub Flow'],
+  cyber: ['Python', 'TensorFlow', 'Keras', 'GloVe', 'VGG16', 'scikit-learn', 'TensorFlow.js'],
 }
 const skillItems = {
   languages: ['Python', 'Java', 'JavaScript', 'TypeScript', 'Go', 'SQL', 'HTML/CSS'],
@@ -75,12 +75,10 @@ const certifications = [
   { name: 'Fundamentals of Digital Marketing', issuer: 'Google' },
   { name: 'Entrepreneurship International', issuer: 'Tel-U Career' },
 ]
-const paperTitle =
-  'Multimodal Cyberbullying Detection on Platform X Using VGG16 Features and Hybrid CNN-BiLSTM with GloVe Feature Expansion'
 
 // ======================= ENGLISH =======================
 const en: Content = {
-  nav: { about: 'About', experience: 'Experience', projects: 'Projects', research: 'Research', skills: 'Skills', contact: 'Contact', cta: 'Let’s talk', top: 'Back to top' },
+  nav: { about: 'About', experience: 'Experience', projects: 'Projects', skills: 'Skills', contact: 'Contact', cta: 'Let’s talk', top: 'Back to top' },
   hero: {
     status: 'Open to opportunities · Indonesia',
     role: 'Full-Stack Developer & QA Engineer',
@@ -102,9 +100,9 @@ const en: Content = {
     photoAlt: 'Photo of Putu Satya Krisnaputra',
   },
   stats: [
-    { value: '6', label: 'Projects built' },
+    { value: '7', label: 'Projects built' },
     { value: '70K', label: 'Records processed' },
-    { value: '84.46%', label: 'Paper model accuracy' },
+    { value: '83.62%', label: 'Cyberbullying model accuracy' },
   ],
   education: { label: 'Education', school: 'Telkom University', degree: 'Bachelor of Informatics', period: '2022 – Present' },
   experience: {
@@ -129,6 +127,18 @@ const en: Content = {
     subtitle: 'Hover a card to inspect it.',
     privateRepo: 'Private repo',
     items: [
+      {
+        title: 'Multimodal Cyberbullying Detection', subtitle: 'Final project · text + image deep learning', year: '2026', icon: 'star', featured: true,
+        github: 'https://github.com/KrisnaPutraaa/deteksi-cyberbullying-multimodal',
+        link: 'https://huggingface.co/spaces/Krizpakez/deteksi-cyberbullying-multimodal',
+        description: 'Detects cyberbullying in Indonesian posts on Platform X by combining a Hybrid CNN-BiLSTM text model (TF-IDF + GloVe feature expansion) with VGG16 image features through late fusion.',
+        highlights: [
+          '43,656 labeled text + image posts, evaluated with stratified group 5-fold cross-validation',
+          'Late fusion reached 83.62% accuracy (Macro-F1 82.80%, AUC 0.894), significant by McNemar’s test',
+          'Browser demo with TensorFlow.js inference, hosted on Hugging Face Spaces',
+        ],
+        tech: tech.cyber,
+      },
       {
         title: 'Clinic Booking & Queue System', subtitle: 'Patient queue & clinic booking web app', year: '2026', icon: 'cross', featured: true,
         link: 'https://antrean-dr-dhena.vercel.app',
@@ -171,16 +181,8 @@ const en: Content = {
       },
     ],
   },
-  research: {
-    label: '04 · Research',
-    title: 'Publication.',
-    status: 'Submitted for review · 2026',
-    authors: 'P. S. Krisnaputra et al.',
-    paperTitle,
-    summary: 'First author. A Hybrid CNN-BiLSTM text branch (TF-IDF + GloVe) fused with a VGG16 image branch over 45,404 labeled Indonesian posts. Late fusion raised accuracy to 84.46% (+0.82%), verified with McNemar’s test.',
-  },
   skills: {
-    label: '05 · Skills',
+    label: '04 · Skills',
     title: 'Tools of the trade.',
     subtitle: 'My inventory, sorted by category.',
     groups: [
@@ -195,7 +197,7 @@ const en: Content = {
   },
   certifications,
   contact: {
-    label: '06 · Contact',
+    label: '05 · Contact',
     title: 'Let’s build something',
     titleMuted: 'reliable together.',
     text: 'Open to internships, full-time roles and collaborations in software engineering, QA and data.',
@@ -206,7 +208,7 @@ const en: Content = {
 
 // ======================= BAHASA INDONESIA =======================
 const id: Content = {
-  nav: { about: 'Tentang', experience: 'Pengalaman', projects: 'Proyek', research: 'Riset', skills: 'Keahlian', contact: 'Kontak', cta: 'Hubungi saya', top: 'Kembali ke atas' },
+  nav: { about: 'Tentang', experience: 'Pengalaman', projects: 'Proyek', skills: 'Keahlian', contact: 'Kontak', cta: 'Hubungi saya', top: 'Kembali ke atas' },
   hero: {
     status: 'Terbuka untuk peluang · Indonesia',
     role: 'Full-Stack Developer & QA Engineer',
@@ -228,9 +230,9 @@ const id: Content = {
     photoAlt: 'Foto Putu Satya Krisnaputra',
   },
   stats: [
-    { value: '6', label: 'Proyek dibuat' },
+    { value: '7', label: 'Proyek dibuat' },
     { value: '70K', label: 'Data diolah' },
-    { value: '84.46%', label: 'Akurasi model paper' },
+    { value: '83,62%', label: 'Akurasi model cyberbullying' },
   ],
   education: { label: 'Pendidikan', school: 'Telkom University', degree: 'S1 Informatika', period: '2022 – Sekarang' },
   experience: {
@@ -255,6 +257,18 @@ const id: Content = {
     subtitle: 'Arahkan kursor ke kartu untuk melihat lebih dekat.',
     privateRepo: 'Repo privat',
     items: [
+      {
+        title: 'Deteksi Cyberbullying Multimodal', subtitle: 'Tugas akhir · deep learning teks + gambar', year: '2026', icon: 'star', featured: true,
+        github: 'https://github.com/KrisnaPutraaa/deteksi-cyberbullying-multimodal',
+        link: 'https://huggingface.co/spaces/Krizpakez/deteksi-cyberbullying-multimodal',
+        description: 'Mendeteksi cyberbullying pada unggahan berbahasa Indonesia di Platform X dengan menggabungkan model teks Hybrid CNN-BiLSTM (TF-IDF + ekspansi fitur GloVe) dan fitur gambar VGG16 melalui late fusion.',
+        highlights: [
+          '43.656 unggahan teks + gambar berlabel, dievaluasi dengan stratified group 5-fold',
+          'Late fusion mencapai akurasi 83,62% (Macro-F1 82,80%, AUC 0,894), signifikan dengan uji McNemar',
+          'Demo di browser dengan inferensi TensorFlow.js, di-hosting di Hugging Face Spaces',
+        ],
+        tech: tech.cyber,
+      },
       {
         title: 'Sistem Booking & Antrean Dokter', subtitle: 'Platform antrean pasien & manajemen klinik', year: '2026', icon: 'cross', featured: true,
         link: 'https://antrean-dr-dhena.vercel.app',
@@ -297,16 +311,8 @@ const id: Content = {
       },
     ],
   },
-  research: {
-    label: '04 · Riset',
-    title: 'Publikasi.',
-    status: 'Dalam proses review · 2026',
-    authors: 'P. S. Krisnaputra et al.',
-    paperTitle,
-    summary: 'Penulis pertama. Cabang teks Hybrid CNN-BiLSTM (TF-IDF + GloVe) digabung dengan cabang gambar VGG16 pada 45.404 unggahan berbahasa Indonesia. Late fusion menaikkan akurasi menjadi 84,46% (+0,82%), diverifikasi dengan uji McNemar.',
-  },
   skills: {
-    label: '05 · Keahlian',
+    label: '04 · Keahlian',
     title: 'Perlengkapan saya.',
     subtitle: 'Isi inventaris saya, dikelompokkan per kategori.',
     groups: [
@@ -321,7 +327,7 @@ const id: Content = {
   },
   certifications,
   contact: {
-    label: '06 · Kontak',
+    label: '05 · Kontak',
     title: 'Mari membangun sesuatu',
     titleMuted: 'yang andal bersama.',
     text: 'Terbuka untuk magang, posisi full-time, dan kolaborasi di bidang software engineering, QA, dan data.',

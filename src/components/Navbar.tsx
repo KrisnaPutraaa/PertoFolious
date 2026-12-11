@@ -13,7 +13,6 @@ export default function Navbar() {
     { href: '#about', label: t.nav.about },
     { href: '#experience', label: t.nav.experience },
     { href: '#projects', label: t.nav.projects },
-    { href: '#research', label: t.nav.research },
     { href: '#skills', label: t.nav.skills },
   ]
 

@@ -117,7 +117,7 @@ export default function Projects() {
   return (
     <section id="projects" className="mx-auto max-w-6xl px-5 py-24 md:px-8 md:py-32">
       <SectionHeading label={t.projects.label} title={t.projects.title} subtitle={t.projects.subtitle} />
-      <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+      <div className="grid gap-5 md:grid-cols-2">
         {items.filter((p) => p.featured).map((p, i) => (
           <Reveal key={p.title} delay={i * 100}>
             <ProjectCard project={p} large privateLabel={t.projects.privateRepo} />
