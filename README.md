@@ -17,15 +17,14 @@ Final-year Informatics student at Telkom University · Former Service Quality As
 
 ## About
 
-This repository contains the source code of my personal portfolio website — a fast, responsive single-page application showcasing my experience, projects, research and technical skills.
+This repository contains the source code of my personal portfolio website — a fast, responsive single-page application showcasing my experience, projects and technical skills.
 
 I work across the software development life cycle: functional and non-functional testing, full-stack development with **Spring Boot**, **React** and **FastAPI**, and large-scale data processing with **Apache Spark**.
 
 ## Highlights
 
 - **Experience** — Service Quality Assurance Intern at Telkomsel (2025)
-- **Research** — First author, *Multimodal Cyberbullying Detection on Platform X Using VGG16 Features and Hybrid CNN-BiLSTM with GloVe Feature Expansion* (submitted, 2026)
-- **Projects** — Crypto RSI Heatmap, Cardiovascular Risk Prediction (Apache Spark), IoT Monitoring Bot, and more
+- **Projects** — Multimodal Cyberbullying Detection (final project), Clinic Booking & Queue System, Crypto RSI Heatmap, Cardiovascular Risk Prediction (Apache Spark), IoT Monitoring Bot, and more
 
 ## Tech Stack
 
