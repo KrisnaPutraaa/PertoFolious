@@ -82,7 +82,7 @@ The site will be available at `http://localhost:5173/PertoFolious/`.
 | Email    | [krisnaaa.putra2004@gmail.com](mailto:krisnaaa.putra2004@gmail.com)  |
 | WhatsApp | [+62 878-5197-0064](https://wa.me/6287851970064)                     |
 | LinkedIn | [linkedin.com/in/krisnaaaputra](https://linkedin.com/in/krisnaaaputra) |
-| GitHub   | [github.com/krizpakez-beep](https://github.com/krizpakez-beep)       |
+| GitHub   | [github.com/KrisnaPutraaa](https://github.com/KrisnaPutraaa)         |
 
 ---
 

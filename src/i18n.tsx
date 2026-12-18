@@ -12,8 +12,8 @@ function initialLang(): Lang {
   } catch {
     /* storage tidak tersedia */
   }
-  // pengunjung dengan browser berbahasa Indonesia otomatis dapat versi Indonesia
-  return navigator.language?.toLowerCase().startsWith('id') ? 'id' : 'en'
+  // always default to English; Indonesian is available through the EN / ID toggle
+  return 'en'
 }
 
 export function LangProvider({ children }: { children: ReactNode }) {
