@@ -14,7 +14,7 @@ export const profile = {
   // Nomor WhatsApp format internasional (62 = Indonesia, tanpa 0 di depan)
   whatsapp: '6287851970064',
   links: {
-    github: 'https://github.com/krizpakez-beep',
+    github: 'https://github.com/KrisnaPutraaa',
     linkedin: 'https://linkedin.com/in/krisnaaaputra',
   },
   // File di folder `public/`
@@ -61,6 +61,7 @@ const tech = {
   bot: ['Python', 'Telegram Bot API', 'IoT'],
   hof: ['HTML', 'CSS', 'GitHub Flow'],
   cyber: ['Python', 'TensorFlow', 'Keras', 'GloVe', 'VGG16', 'scikit-learn', 'TensorFlow.js'],
+  hf: ['Python', 'Pandas', 'NumPy', 'Jupyter', 'Next.js', 'TypeScript', 'Recharts'],
 }
 const skillItems = {
   languages: ['Python', 'Java', 'JavaScript', 'TypeScript', 'Go', 'SQL', 'HTML/CSS'],
@@ -138,6 +139,17 @@ const en: Content = {
           'Browser demo with TensorFlow.js inference, hosted on Hugging Face Spaces',
         ],
         tech: tech.cyber,
+      },
+      {
+        title: 'Hugging Face AI Model Trends', subtitle: 'Time-series analysis & interactive dashboard', year: '2026', icon: 'chart', featured: true,
+        github: 'https://github.com/KrisnaPutraaa/huggingface-ai-model-trends-dashboard',
+        description: 'Tracks how open-source text, image and video generation models on Hugging Face grew from March 2022 to December 2026, using data collected from the public Hugging Face Models API.',
+        highlights: [
+          '564,079 models analysed out of 1.1M scanned, aggregated into 58 monthly data points',
+          '3- and 6-month moving averages plus a linear trend fit, with auto-generated insights',
+          'Static Next.js + Recharts dashboard with category and year filters, light & dark mode',
+        ],
+        tech: tech.hf,
       },
       {
         title: 'Clinic Booking & Queue System', subtitle: 'Patient queue & clinic booking web app', year: '2026', icon: 'cross', featured: true,
@@ -268,6 +280,17 @@ const id: Content = {
           'Demo di browser dengan inferensi TensorFlow.js, di-hosting di Hugging Face Spaces',
         ],
         tech: tech.cyber,
+      },
+      {
+        title: 'Tren Model AI Hugging Face', subtitle: 'Analisis time series & dashboard interaktif', year: '2026', icon: 'chart', featured: true,
+        github: 'https://github.com/KrisnaPutraaa/huggingface-ai-model-trends-dashboard',
+        description: 'Memetakan pertumbuhan model open-source pembangkit teks, gambar, dan video di Hugging Face dari Maret 2022 hingga Desember 2026, dengan data dari Hugging Face Models API publik.',
+        highlights: [
+          '564.079 model dianalisis dari 1,1 juta yang dipindai, diringkas menjadi 58 titik data bulanan',
+          'Moving average 3 dan 6 bulan serta garis tren linear, lengkap dengan insight otomatis',
+          'Dashboard statis Next.js + Recharts dengan filter kategori dan tahun, mode terang & gelap',
+        ],
+        tech: tech.hf,
       },
       {
         title: 'Sistem Booking & Antrean Dokter', subtitle: 'Platform antrean pasien & manajemen klinik', year: '2026', icon: 'cross', featured: true,
