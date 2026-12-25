@@ -119,6 +119,15 @@ const en: Content = {
           'Partnered with product and engineering teams to triage defects and confirm fixes, contributing to smoother, lower-defect releases.',
         ],
       },
+      {
+        role: 'Public Relations',
+        company: 'IMA SEC Telkom University',
+        period: '2024',
+        points: [
+          'Committee member, Benchmark 2023 YEC UB.',
+          'Logistics committee, Marketing Goes to Campus (MGTC) XI: “Building Brand Recognition for New Brand”.',
+        ],
+      },
     ],
   },
   projects: {
@@ -247,6 +256,15 @@ const id: Content = {
           'Melakukan pengujian fungsional dan non-fungsional pada aplikasi digital dan layanan TI, memastikan perilakunya sesuai kebutuhan teknis dan bisnis.',
           'Mendukung aktivitas QA di seluruh SDLC, mulai dari peninjauan kebutuhan hingga verifikasi rilis.',
           'Bekerja sama dengan tim produk dan engineering untuk memilah bug dan memastikan perbaikannya, sehingga rilis lebih lancar dan minim cacat.',
+        ],
+      },
+      {
+        role: 'Public Relations',
+        company: 'IMA SEC Telkom University',
+        period: '2024',
+        points: [
+          'Panitia Benchmark 2023 YEC UB.',
+          'Panitia divisi logistik Marketing Goes to Campus (MGTC) XI: “Building Brand Recognition for New Brand”.',
         ],
       },
     ],
